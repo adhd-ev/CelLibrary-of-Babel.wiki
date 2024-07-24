@@ -3,7 +3,7 @@ This project uses a custom save format called LB1. This allows us to remove any 
 ## Syntax
 `LB1 <width:10> <height:10> <cells:17>`
 
-Cells:
+Cells
 ------
 |Code|Cell|Code|Cell|Code|Cell|Code|Cell|
 |--|--|--|--|--|--|--|--|
@@ -13,5 +13,5 @@ Cells:
 |d|![Slide Vertical](https://github.com/adhd-ev/CelLibrary-of-Babel/blob/main/TEXTURES/13.png)|e|![Enemy](https://github.com/adhd-ev/CelLibrary-of-Babel/blob/main/TEXTURES/14.png)|f|![Trash Cell](https://github.com/adhd-ev/CelLibrary-of-Babel/blob/main/TEXTURES/15.png)|x|![Inmoveable](https://github.com/adhd-ev/CelLibrary-of-Babel/blob/main/TEXTURES/16.png)|
 |0|Empty|
 
-## Special Operators:
+## Special Operators
 * `C*X`: Repeat the cell `C` `X` times. Example: `a1*54` = `a111114`
